@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.logo h2 {
+    color: hotpink;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    padding-right: 50px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: hotpink;
+}
+
+.hero-image {
+    background-image: url("../images/home-hero-image.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 600px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image h1 {
+    font-size: 50px;
+    color: white;
+    text-shadow: 4px 4px 4px hotpink;
+    text-align: center;
+}
+
+
+.news-section {
+    padding: 60px 40px;
+    background-color: rgb(40, 40, 40);
+    text-align: center;
+}
+
+.news-section h2 {
+    font-size: 35px;
+    color: hotpink;
+    margin-bottom: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.news-card {
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-date {
+    color: hotpink;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.news-content h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.news-content p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.news-content a {
+    color: hotpink;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.news-content a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+

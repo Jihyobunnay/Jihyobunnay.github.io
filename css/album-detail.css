@@ -1,0 +1,264 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background-color: black;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: hotpink;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: hotpink;
+}
+
+/* ALBUM INFORMATION */
+.album-info {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+}
+
+/* ALBUM IMAGE */
+#album-image {
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 0 25px rgba(255, 105, 180, 0.25);
+}
+
+/* ALBUM TEXT */
+.album-info h1,
+.album-info p {
+    text-align: left;
+}
+
+.album-info h1 {
+    color: hotpink;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.album-info p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* GENERAL SECTIONS */
+.album-versions,
+.photocards-section,
+.inclusions-section {
+    margin: 60px;
+}
+
+.album-versions h2,
+.photocards-section h2,
+.inclusions-section h2 {
+    color: hotpink;
+    border-bottom: 2px solid hotpink;
+    padding-bottom: 10px;
+}
+
+/* ALBUM VERSIONS */
+.version-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.version-button {
+    background-color: #1c1c1c;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.version-button:hover {
+    border-color: hotpink;
+    color: hotpink;
+}
+
+.version-button.active {
+    background-color: hotpink;
+    color: white;
+    border-color: hotpink;
+}
+
+/* SELECTED VERSION */
+#selected-version-info {
+    text-align: left;
+    margin: 25px 0;
+}
+
+.selected-version-image {
+    width: 250px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#selected-version-info h3 {
+    color: hotpink;
+    margin-top: 12px;
+}
+
+/* PHOTOCARDS */
+.photocard-grid {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.photocard-card {
+    background-color: #1c1c1c;
+    padding: 6px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.photocard-card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.photocard-card p {
+    color: hotpink;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+/* INCLUSIONS */
+.inclusion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.inclusion-card {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inclusion-card p {
+    color: hotpink;
+}
+
+/* TRACKLIST */
+.tracklist {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.tracklist h2 {
+    color: hotpink;
+    font-size: 30px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    border-bottom: 2px solid hotpink;
+    padding-bottom: 10px;
+}
+
+.tracklist ol {
+    padding-left: 30px;
+}
+
+.tracklist li {
+    background-color: #222;
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.tracklist li:hover {
+    background-color: #3a2030;
+    color: hotpink;
+    transform: translateX(5px);
+}
+
+/* BACK BUTTON */
+.back-button {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.back-button a {
+    display: inline-block;
+    color: white;
+    background-color: hotpink;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-button a:hover {
+    background-color: white;
+    color: black;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

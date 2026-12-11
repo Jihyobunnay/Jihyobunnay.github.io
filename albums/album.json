@@ -1,0 +1,1844 @@
+[
+    {
+        "id": "square-one",
+        "title": "Square One",
+        "date": "August 8, 2016",
+        "type": "Debut Album",
+        "image": "../images/albums/square-one.jpg",
+        "description": "BLACKPINK's debut single album.",
+        "tracks": [
+            "Whistle",
+            "Boombayah"
+        ],
+        "versions": [
+            {
+                "name": "Signed Promo Version",
+                "image": "../images/albums/album-ver/square-one.jpg"
+            }
+        ]
+    },
+    {
+        "id": "square-two",
+        "title": "Square Two",
+        "date": "November 1, 2016",
+        "type": "2nd single Album",
+        "image": "../images/albums/square-two.jpg",
+        "description": "BLACKPINK's second single album.",
+        "tracks": [
+            "Playing with Fire",
+            "Stay",
+            "Whistle (Acoustic Version)"
+        ],
+        "versions": [
+            {
+                "name": "Signed Promo Version",
+                "image": "../images/albums/album-ver/square-two.jpg"
+            }
+        ]
+    },
+    {
+        "id": "aiyl",
+        "title": "As if it's your last",
+        "date": "June 22, 2017",
+        "type": "1st Digital Single",
+        "image": "../images/albums/asifitsyourlast.jpg",
+        "description": "BLACKPINK's first digital single.",
+        "tracks": [
+            "As if it's your last"
+        ],
+        "versions": [
+            {
+                "name": "Signed Promo Version",
+                "image": "../images/albums/album-ver/aiyl.jpg"
+            }
+        ]
+    },
+    {
+        "id": "square-up",
+        "title": "Square Up",
+        "date": "June 15, 2018",
+        "type": "1st Mini Album",
+        "image": "../images/albums/square-up.jpg",
+        "description": "BLACKPINK's first mini album.",
+        "tracks": [
+            "DDU-DU DDU-DU",
+            "Forever Young",
+            "Really",
+            "See U Later"
+        ],
+        "versions": [
+            {
+                "id": "black",
+                "name": "Black Version",
+                "image": "../images/albums/album-ver/square-up-black.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-rose-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/square-up/square-up-black-lisa-2.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "pink",
+                "name": "Pink Version",
+                "image": "../images/albums/album-ver/square-up-pink.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-rose-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/square-up/square-up-pink-lisa-2.jpg"
+                    }
+                ]
+            }
+        ],
+        "inclusions": [
+            "CD Box",
+            "Photobook",
+            "Renticular Lyrics Book",
+            "Photo postcard",
+            "Random photocard (1 of 4)",
+            "Random Selfie (1 of 4)",
+            "Poster (Double-sided)"
+        ]
+    },
+    {
+        "id": "solo",
+        "title": "SOLO",
+        "date": "November 12, 2018",
+        "type": "Debut Solo Single",
+        "image": "../images/albums/solo.jpg",
+        "description": "Jennie's debut solo single.",
+        "tracks": [
+            "SOLO"
+        ],
+        "versions": [
+            {
+                "name": "Photobook Version",
+                "image": "../images/albums/album-ver/solo.jpg"
+            },
+            {
+                "name": "Special Photobook Version",
+                "image": "../images/albums/album-ver/solo-sp-photobook.jpg"
+            }
+        ],
+        "inclusions": [
+            "Hardcover Photobook",
+            "CD",
+            "Random Lyrics postcard (1 of 2)",
+            "Random photocard (1 of 5)",
+            "Poster (Double-sided)"
+        ]
+    },
+    {
+        "id": "ktl",
+        "title": "Kill This Love",
+        "date": "April 5, 2019",
+        "type": "2nd Mini Album",
+        "image": "../images/albums/ktl.jpg",
+        "description": "BLACKPINK's second mini album, featuring the hit title track Kill This Love.",
+        "tracks": [
+            "Kill This Love",
+            "Don't Know What To Do",
+            "Kick It",
+            "Hope Not",
+            "DDU-DU DDU-DU (Remix)"
+        ],
+        "versions": [
+            {
+                "id": "black",
+                "name": "Black Version",
+                "image": "../images/albums/album-ver/ktl-black.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-rose-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/ktl/ktl-black-lisa-2.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "pink",
+                "name": "Pink Version",
+                "image": "../images/albums/album-ver/ktl-pink.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-rose-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/ktl/ktl-pink-lisa-2.jpg"
+                    }
+                ]
+            }
+        ],
+        "inclusions": [
+            "Out Box",
+            "Photobook",
+            "Photo Zine",
+            "Accordion Lyrics Book",
+            "Disc",
+            "Random Photo Cards (4 of 16)",
+            "Random Polaroid Photo Card (1 of 8)",
+            "Sticker Set",
+            "Random Folded Poster (1 of 4)",
+            "Folded Poster (Double Sided)"
+        ]
+    },
+    {
+        "id": "hylt",
+        "title": "How You Like That",
+        "date": "June 26, 2020",
+        "type": "Pre-Release Single",
+        "image": "../images/albums/howyoulikethat.jpg",
+        "description": "BLACKPINK's pre-release single.",
+        "tracks": [
+            "How You Like That"
+        ],
+        "versions": [
+            {
+                "name": "Photobook Version",
+                "image": "../images/albums/album-ver/hylt.jpg"
+            }
+        ],
+        "photocards": [
+            {
+                "member": "Jisoo",
+                "image": "../images/albums/album-ver/hylt/hylt-jisoo-1.jpg"
+            },
+            {
+                "member": "Jisoo",
+                "image": "../images/albums/album-ver/hylt/hylt-jisoo-2.jpg"
+            },
+            {
+                "member": "Jisoo",
+                "image": "../images/albums/album-ver/hylt/hylt-jisoo-3.jpg"
+            },
+            {
+                "member": "Jisoo",
+                "image": "../images/albums/album-ver/hylt/hylt-jisoo-4.jpg"
+            },
+            {
+                "member": "Jennie",
+                "image": "../images/albums/album-ver/hylt/hylt-jennie-1.jpg"
+            },
+            {
+                "member": "Jennie",
+                "image": "../images/albums/album-ver/hylt/hylt-jennie-2.jpg"
+            },
+            {
+                "member": "Jennie",
+                "image": "../images/albums/album-ver/hylt/hylt-jennie-3.jpg"
+            },
+            {
+                "member": "Jennie",
+                "image": "../images/albums/album-ver/hylt/hylt-jennie-4.jpg"
+            },
+            {
+                "member": "Rosé",
+                "image": "../images/albums/album-ver/hylt/hylt-rose-1.jpg"
+            },
+            {
+                "member": "Rosé",
+                "image": "../images/albums/album-ver/hylt/hylt-rose-2.jpg"
+            },
+            {
+                "member": "Rosé",
+                "image": "../images/albums/album-ver/hylt/hylt-rose-3.jpg"
+            },
+            {
+                "member": "Rosé",
+                "image": "../images/albums/album-ver/hylt/hylt-rose-4.jpg"
+            },
+            {
+                "member": "Lisa",
+                "image": "../images/albums/album-ver/hylt/hylt-lisa-1.jpg"
+            },
+            {
+                "member": "Lisa",
+                "image": "../images/albums/album-ver/hylt/hylt-lisa-2.jpg"
+            },
+            {
+                "member": "Lisa",
+                "image": "../images/albums/album-ver/hylt/hylt-lisa-3.jpg"
+            },
+            {
+                "member": "Lisa",
+                "image": "../images/albums/album-ver/hylt/hylt-lisa-4.jpg"
+            }
+        ],
+        "inclusions": [
+            "Photobook",
+            "CD",
+            "Accordion Lyrics Book",
+            "Random Postcard (1 of 8)",
+            "Random Polaroid (1 of 16)",
+            "Folded Poster",
+            "Poster (Double-sided)"
+        ]
+    },
+    {
+        "id": "ice",
+        "title": "Ice Cream",
+        "date": "August 28, 2020",
+        "type": "Pre-Release Single",
+        "image": "../images/albums/ice-cream.jpg",
+        "description": "BLACKPINK's pre-release single.",
+        "tracks": [
+            "Ice Cream (with Selena Gomez)"
+        ]
+    },
+    {
+        "id": "the-album",
+        "title": "The Album",
+        "date": "October 2, 2020",
+        "type": "Pre-Release Single",
+        "image": "../images/albums/the-album.jpg",
+        "description": "BLACKPINK's full album.",
+        "tracks": [
+            "How You Like That",
+            "Ice Cream (with Selena Gomez)",
+            "Pretty Savage",
+            "Bet You Wanna (Feat. Cardi B)",
+            "Lovesick Girls",
+            "Crazy Over You",
+            "Love To Hate Me",
+            "You Never Know"
+        ],
+        "versions": [
+            {
+                "id": "version-1",
+                "name": "Version 1",
+                "image": "../images/albums/album-ver/the-album-ver-1.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-3.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-4.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-5.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-3.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-4.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-5.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-3.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-4.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-5.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-3.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-4.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-5.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Hardcover Photobook",
+                    "Postcard Set",
+                    "Credit Sheet",
+                    "Lyrics Booklet",
+                    "Random Photocard (2 of 20)",
+                    "Random Postcard (2 of 20)",
+                    "Random Sticker (1 of 4)",
+                    "Mounted Photocard",
+                    "CD"
+                ]
+            },
+            {
+                "id": "version-2",
+                "name": "Version 2",
+                "image": "../images/albums/album-ver/the-album-ver-2.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-3.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-4.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-5.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-3.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-4.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-5.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-3.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-4.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-5.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-3.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-4.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-5.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Hardcover Photobook",
+                    "Postcard Set",
+                    "Credit Sheet",
+                    "Lyrics Booklet",
+                    "Random Photocard (2 of 20)",
+                    "Random Postcard (2 of 20)",
+                    "Random Sticker (1 of 4)",
+                    "Mounted Photocard",
+                    "CD"
+                ]
+            },
+            {
+                "id": "version-3",
+                "name": "Version 3",
+                "image": "../images/albums/album-ver/the-album-ver-3.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-3.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-4.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-5.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-3.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-4.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-5.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-3.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-4.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-5.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-3.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-4.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-5.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Hardcover Photobook",
+                    "Postcard Set",
+                    "Credit Sheet",
+                    "Lyrics Booklet",
+                    "Random Photocard (2 of 20)",
+                    "Random Postcard (2 of 20)",
+                    "Random Sticker (1 of 4)",
+                    "Mounted Photocard",
+                    "CD"
+                ]
+            },
+            {
+                "id": "version-4",
+                "name": "Version 4",
+                "image": "../images/albums/album-ver/the-album-ver-4.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-3.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-4.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/the-album/jisoo-5.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-3.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-4.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/the-album/jennie-5.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-3.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-4.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/the-album/rose-5.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-3.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-4.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/the-album/lisa-5.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Hardcover Photobook",
+                    "Postcard Set",
+                    "Credit Sheet",
+                    "Lyrics Booklet",
+                    "Random Photocard (2 of 20)",
+                    "Random Postcard (2 of 20)",
+                    "Random Sticker (1 of 4)",
+                    "Mounted Photocard",
+                    "CD"
+                ]
+            },
+            {
+                "id": "vinyl",
+                "name": "Vinyl Version",
+                "image": "../images/albums/album-ver/the-album-vinyl.jpg"
+            },
+            {
+                "id": "limited-vinyl",
+                "name": "Limited Edition Vinyl Version (only 18.888)",
+                "image": "../images/albums/album-ver/the-album-limited-vinyl.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "LP",
+                    "Photobook Set (4ver. each 60p)",
+                    "Standing Photocard Set (4ea)",
+                    "Large Postcard Set (20ea)",
+                    "Polaroid Set (20ea)",
+                    "Limited Numbering Card (1ea)",
+                    "Pin Button (5ea)",
+                    "Large Photocard Set (6ea)",
+                    "Large Pet Photocard Set (2ea)",
+                    "Sticker"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "r",
+        "title": "-R-",
+        "date": "November 12, 2021",
+        "type": "Debut Solo Single",
+        "image": "../images/albums/r.jpg",
+        "description": "Rosé's debut solo single.",
+        "tracks": [
+            "On The Ground",
+            "Gone"
+        ],
+        "versions": [
+            {
+                "id": "album",
+                "name": "Album",
+                "image": "../images/albums/album-ver/rose-r-album.jpg",
+                "photocards": [
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-3.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-4.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-5.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-6.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-7.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-8.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/r/rolo-9.jpg"
+                    },
+                    {
+                        "member": "Ktown4u POB",
+                        "image": "../images/albums/album-ver/r/ktown4u-1.jpg"
+                    },
+                    {
+                        "member": "Ktown4u POB",
+                        "image": "../images/albums/album-ver/r/ktown4u-2.jpg"
+                    },
+                    {
+                        "member": "Ktown4u POB",
+                        "image": "../images/albums/album-ver/r/ktown4u-3.jpg"
+                    },
+                    {
+                        "member": "YG Select POB",
+                        "image": "../images/albums/album-ver/r/yg-select-1.jpg"
+                    },
+                    {
+                        "member": "YG Select POB",
+                        "image": "../images/albums/album-ver/r/yg-select-2.jpg"
+                    },
+                    {
+                        "member": "Makestar POB",
+                        "image": "../images/albums/album-ver/r/makestar.png"
+                    },
+                    {
+                        "member": "Vibe Card",
+                        "image": "../images/albums/album-ver/r/vibe-card.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Photobook",
+                    "Lyrics Paper",
+                    "Random Postcard (4 of 18)",
+                    "Random Polaroid (2 of 9)",
+                    "Sticker Set",
+                    "CD",
+                    "Random Double Sided Poster (1 of 4)"
+                ]
+            },
+            {
+                "name": "Kit Version",
+                "image": "../images/albums/album-ver/rose-r-kit.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "Double Sided Photocard Set (12ea)",
+                    "Lyrics Paper",
+                    "Thanks to",
+                    "Metal Badge"
+                ]
+            },
+            {
+                "name": "Vinyl Version",
+                "image": "../images/albums/album-ver/rose-r-vinyl.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "Vinyl",
+                    "Large Lenticular Photocard",
+                    "Large Double Sided Photocard (4ea)",
+                    "Gatefold",
+                    "Lyrics Sleeve",
+                    "Folded Double Sided Poster",
+                    "Mini Flip Book",
+                    "Metal Badge (3ea)"
+                ]
+            },
+            {
+                "name": "Photobook Special Edition Version",
+                "image": "../images/albums/album-ver/r-photobook.jpg",
+                "inclusions": [
+                    "Photobook",
+                    "Photo Card (3ea)",
+                    "Sticker Set",
+                    "Random Instax Photo Film (1 of 26) First press only",
+                    "Clear Bag First press only",
+                    "Random Polaroid Photo Card (1 of 26) Second press only"
+                ]
+            }
+        ],
+        "inclusions": [
+            "Package Box",
+            "Photobook",
+            "Lyrics Paper",
+            "Random Postcard (4 of 18)",
+            "Random Polaroid (2 of 9)",
+            "Sticker set",
+            "CD",
+            "Random Double Sided Poster (1 of 4)"
+        ]
+    },
+    {
+        "id": "lalisa",
+        "title": "LALISA",
+        "date": "September 10, 2021",
+        "type": "Debut Solo Single",
+        "image": "../images/albums/lalisa.jpg",
+        "description": "Lisa's debut solo single.",
+        "tracks": [
+            "LALISA",
+            "Money"
+        ],
+        "versions": [
+            {
+                "id": "black-album",
+                "name": "Black Version",
+                "image": "../images/albums/album-ver/lalisa-black-album.jpg",
+                "photocards": [
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-black-1.jpg"
+                    },
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-black-2.jpg"
+                    },
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-black-3.jpg"
+                    },
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-black-4.jpg"
+                    },
+                    {
+                        "member": "Rare Black PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-black-1.jpg"
+                    },
+                    {
+                        "member": "Rare Black PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-black-2.jpg"
+                    },
+                    {
+                        "member": "Rare Black PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-black-3.jpg"
+                    },
+                    {
+                        "member": "Rare Black PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-black-4.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Photobook",
+                    "Lyrics Paper",
+                    "CD",
+                    "Random Postcard (1 of 4)",
+                    "Random Polaroid (1 of 4)",
+                    "Double Sided Poster",
+                    "Random Rare Black Photocard (1 of 4) First press only",
+                    "Rare Golden Ticket (1ea) only 50ea"
+                ]
+            },
+            {
+                "id": "gold-album",
+                "name": "Gold Version",
+                "image": "../images/albums/album-ver/lalisa-gold-album.jpg",
+                "photocards": [
+                    {
+                        "member": "Gold ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-gold-1.jpg"
+                    },
+                    {
+                        "member": "Gold ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-gold-2.jpg"
+                    },
+                    {
+                        "member": "Gold ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-gold-3.jpg"
+                    },
+                    {
+                        "member": "Gold ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-gold-4.jpg"
+                    },
+                    {
+                        "member": "Rare Gold PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-gold-1.jpg"
+                    },
+                    {
+                        "member": "Rare Gold PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-gold-2.jpg"
+                    },
+                    {
+                        "member": "Rare Gold PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-gold-3.jpg"
+                    },
+                    {
+                        "member": "Rare Gold PC",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-limited-gold-4.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Photobook",
+                    "Lyrics Paper",
+                    "CD",
+                    "Random Postcard (1 of 4)",
+                    "Random Polaroid (1 of 4)",
+                    "Double Sided Poster",
+                    "Random Rare Black Photocard (1 of 4) First press only",
+                    "Rare Golden Ticket (1ea) only 50ea"
+                ]
+            },
+            {
+                "id": "kit-album",
+                "name": "Kit Version",
+                "image": "../images/albums/album-ver/lalisa-kit.jpg",
+                "photocards": [
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-kit-1.jpg"
+                    },
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-kit-2.jpg"
+                    },
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-kit-3.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Package Box",
+                    "Air Kit",
+                    "Photocard Set (15ea)",
+                    "Lyrics Paper",
+                    "Random Polaroid (1 of 3)",
+                    "Grip Holder"
+                ]
+            },
+            {
+                "id": "vinyl-album",
+                "name": "Vinyl Version",
+                "image": "../images/albums/album-ver/lalisa-vinyl.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "Gatefold",
+                    "Vinyl",
+                    "Message Card",
+                    "Double Sided Large Photocard Set (7ea)",
+                    "Sticker Set",
+                    "Double Sided Folded Poster (2ea)",
+                    "Lyrics Paper",
+                    "Leather Compact Mirror"
+                ]
+            },
+            {
+                "id": "gold-vinyl-album",
+                "name": "Gold Vinyl Version (only 3.270)",
+                "image": "../images/albums/album-ver/lalisa-gold-vinyl.jpg",
+                "photocards": [
+                    {
+                        "member": "Gold Vinyl ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-gold-vinyl-1.jpg"
+                    },
+                    {
+                        "member": "Gold Vinyl ver.",
+                        "image": "../images/albums/album-ver/lalisa/lalisa-gold-vinyl-2.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Vinyl Clear Case",
+                    "Gold Vinyl",
+                    "Vinyl Pet Sleeve",
+                    "Double-sided Round Photocard Set (19ea)",
+                    "Double-sided Round Lyrics Card",
+                    "Random Polaroid (1 of 4)",
+                    "Selfie Photocard Set (2ea)",
+                    "Vinyl Stand & Envelope"
+                ]
+            },
+            {
+                "id": "photobook",
+                "name": "Lisa Lalisa Photobook Special Edition",
+                "image": "../images/albums/album-ver/lalisa-photobook.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "Hard Cover Photobook",
+                    "Polaroid Set (5ea)",
+                    "Accordion Postcard Set",
+                    "Tyvek Pouch",
+                    "Random Instax Photo Film (1 of 7) only 300ea"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "pink-venom",
+        "title": "Pink Venom",
+        "date": "August 19, 2022",
+        "type": "Pre-Release Single",
+        "image": "../images/albums/pink-venom.jpg",
+        "description": "BLACKPINK's pre-release single.",
+        "tracks": [
+            "Pink Venom"
+        ]
+    },
+    {
+        "id": "born-pink",
+        "title": "Born Pink",
+        "date": "September 16, 2022",
+        "type": "2nd Full Album",
+        "image": "../images/albums/born-pink.jpg",
+        "description": "BLACKPINK's second full album.",
+        "tracks": [
+            "Pink Venom",
+            "Shut Down",
+            "Typa Girl",
+            "Yeah Yeah Yeah",
+            "Hard To Love",
+            "The Happiest Girl",
+            "Tally",
+            "Ready To Love"
+        ],
+        "versions": [
+            {
+                "name": "Black Version",
+                "image": "../images/albums/album-ver/born-pink-black.jpg"
+            },
+            {
+                "name": "Pink Version",
+                "image": "../images/albums/album-ver/born-pink-pink.jpg"
+            },
+            {
+                "name": "Grey Version",
+                "image": "../images/albums/album-ver/born-pink-grey.jpg"
+            },
+            {
+                "name": "Jewelcase Jisoo Version",
+                "image": "../images/albums/album-ver/born-pink-jisoo-jewelcase.jpg"
+            },
+            {
+                "name": "Jewelcase Jennie Version",
+                "image": "../images/albums/album-ver/born-pink-jennie-jewelcase.jpg"
+            },
+            {
+                "name": "Jewelcase Rosé Version",
+                "image": "../images/albums/album-ver/born-pink-rose-jewelcase.jpg"
+            },
+            {
+                "name": "Jewelcase Lisa Version",
+                "image": "../images/albums/album-ver/born-pink-lisa-jewelcase.jpg"
+            },
+            {
+                "name": "Vinyl Clear Version",
+                "image": "../images/albums/album-ver/born-pink-vinyl-clear.png"
+            },
+            {
+                "name": "Vinyl Black Ice Version",
+                "image": "../images/albums/album-ver/born-pink-vinyl-black-ice.png"
+            },
+            {
+                "name": "Vinyl Pink Version",
+                "image": "../images/albums/album-ver/born-pink-vinyl-pink.png"
+            },
+            {
+                "name": "Cassette Jisoo Version",
+                "image": "../images/albums/album-ver/born-pink-jisoo-cassette.png"
+            },
+            {
+                "name": "Cassette Jennie Version",
+                "image": "../images/albums/album-ver/born-pink-jennie-cassette.png"
+            },
+            {
+                "name": "Cassette Rosé Version",
+                "image": "../images/albums/album-ver/born-pink-rose-cassette.png"
+            },
+            {
+                "name": "Cassette Lisa Version",
+                "image": "../images/albums/album-ver/born-pink-lisa-cassette.png"
+            },
+            {
+                "name": "CD Version",
+                "image": "../images/albums/album-ver/born-pink-cd.jpg"
+            }
+        ]
+    },
+    {
+        "id": "me",
+        "title": "ME",
+        "date": "March 31, 2023",
+        "type": "Debut Solo Single",
+        "image": "../images/albums/me.jpg",
+        "description": "Jisoo's debut solo single.",
+        "tracks": [
+            "Flower",
+            "All Eyes On Me"
+        ],
+        "versions": [
+            {
+                "id": "black",
+                "name": "Black Version",
+                "image": "../images/albums/album-ver/me-black.jpg",
+                "photocards": [
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/me/black-1.jpg"
+                    },
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/me/black-2.jpg"
+                    },
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/me/black-3.jpg"
+                    },
+                    {
+                        "member": "Black ver.",
+                        "image": "../images/albums/album-ver/me/black-4.jpg"
+                    },
+                    {
+                        "member": "Black ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/black-fe-1.jpg"
+                    },
+                    {
+                        "member": "Black ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/black-fe-2.jpg"
+                    },
+                    {
+                        "member": "Black ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/black-fe-3.jpg"
+                    },
+                    {
+                        "member": "Black ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/black-fe-4.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "red",
+                "name": "Red Version",
+                "image": "../images/albums/album-ver/me-red.jpg",
+                "photocards": [
+                    {
+                        "member": "Red ver.",
+                        "image": "../images/albums/album-ver/me/red-1.jpg"
+                    },
+                    {
+                        "member": "Red ver.",
+                        "image": "../images/albums/album-ver/me/red-2.jpg"
+                    },
+                    {
+                        "member": "Red ver.",
+                        "image": "../images/albums/album-ver/me/red-3.jpg"
+                    },
+                    {
+                        "member": "Red ver.",
+                        "image": "../images/albums/album-ver/me/red-4.jpg"
+                    },
+                    {
+                        "member": "Red ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/red-fe-1.jpg"
+                    },
+                    {
+                        "member": "Red ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/red-fe-2.jpg"
+                    },
+                    {
+                        "member": "Red ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/red-fe-3.jpg"
+                    },
+                    {
+                        "member": "Red ver. first ed. only",
+                        "image": "../images/albums/album-ver/me/red-fe-4.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "kit",
+                "name": "Kit Version",
+                "image": "../images/albums/album-ver/me-kit.jpg",
+                "photocards": [
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/me/kit-1.jpg"
+                    },
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/me/kit-2.jpg"
+                    },
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/me/kit-3.jpg"
+                    },
+                    {
+                        "member": "Kit ver.",
+                        "image": "../images/albums/album-ver/me/kit-4.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "tag-a",
+                "name": "Tag A Version",
+                "image": "../images/albums/album-ver/me-tag-a.jpg",
+                "photocards": [
+                    {
+                        "member": "Tag A ver.",
+                        "image": "../images/albums/album-ver/me/tag-a-1.jpg"
+                    },
+                    {
+                        "member": "Tag A ver.",
+                        "image": "../images/albums/album-ver/me/tag-a-2.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "tag-b",
+                "name": "Tag B Version",
+                "image": "../images/albums/album-ver/me-tag-b.jpg",
+                "photocards": [
+                    {
+                        "member": "Tag B ver.",
+                        "image": "../images/albums/album-ver/me/tag-b-1.jpg"
+                    },
+                    {
+                        "member": "Tag B ver.",
+                        "image": "../images/albums/album-ver/me/tag-b-2.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "vinyl",
+                "name": "Vinyl Version",
+                "image": "../images/albums/album-ver/me-vinyl.jpg",
+                "photocards": [
+                    {
+                        "member": "Vinyl ver.",
+                        "image": "../images/albums/album-ver/me/vinyl-1.jpg"
+                    },
+                    {
+                        "member": "Vinyl ver.",
+                        "image": "../images/albums/album-ver/me/vinyl-2.jpg"
+                    },
+                    {
+                        "member": "Vinyl ver.",
+                        "image": "../images/albums/album-ver/me/vinyl-3.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "photobook",
+                "name": "Jisoo ME Special Edition",
+                "image": "../images/albums/album-ver/me-photobook.jpg",
+                "inclusions": [
+                    "Sleeve",
+                    "Photobook",
+                    "Postcardbook",
+                    "Clear Photocard",
+                    "Selfie Photocard (Random 1 of 2)",
+                    "Polaroid (Random 1 of 2)",
+                    "Luggage Tag",
+                    "Sticker",
+                    "Instax Photo Film (Random 1 of 5) only 103ea"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "bptg",
+        "title": "THE GIRLS (BLACKPINK THE GAME OST)",
+        "date": "August 25, 2023",
+        "type": "Single",
+        "image": "../images/albums/bptg.jpg",
+        "description": "BLACKPINK's single.",
+        "tracks": [
+            "THE GIRLS (BLACKPINK THE GAME OST)"
+        ],
+        "versions": [
+        {
+                "id": "stella",
+                "name": "Stella Black & Pink version (Limited edition)",
+                "image": "../images/albums/album-ver/the-girls-stella.jpg",
+                "photocards": [
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/stella-selfie-jisoo.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/stella-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/stella-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/stella-jisoo-3.jpg"
+                    },
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/stella-selfie-jennie.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/stella-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/stella-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/stella-jennie-3.jpg"
+                    },
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/stella-selfie-rose.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/stella-rose-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/stella-rose-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/stella-rose-3.jpg"
+                    },
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/stella-selfie-lisa.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/stella-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/stella-lisa-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/stella-lisa-3.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Tin Case",
+                    "Sticker (Pre-Order only)",
+                    "OST QR Card with Lyrics",
+                    "Selfie with Game Coupon & Card Holder",
+                    "Photo Card Set (8 of 12)",
+                    "The Girls Standee & Keyring Pendants"
+                ]
+            },
+            {
+                "id": "reve",
+                "name": "Reve Black & Pink version (Limited edition)",
+                "image": "../images/albums/album-ver/the-girls-reve.jpg",
+                "photocards": [
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/reve-selfie-jisoo.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/reve-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/reve-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/reve-jisoo-3.jpg"
+                    },
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/reve-selfie-jennie.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/reve-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/reve-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/reve-jennie-3.jpg"
+                    },
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/reve-selfie-rose.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/reve-rose-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/reve-rose-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/reve-rose-3.jpg"
+                    },
+                    {
+                        "member": "Stella Selfie",
+                        "image": "../images/albums/album-ver/the-girls/reve-selfie-lisa.jpg"
+                    },
+                    {
+                        "member": "Stella concept 1",
+                        "image": "../images/albums/album-ver/the-girls/reve-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Stella concept 2",
+                        "image": "../images/albums/album-ver/the-girls/reve-lisa-2.jpg"
+                    },
+                    {
+                        "member": "Stella concept 3",
+                        "image": "../images/albums/album-ver/the-girls/reve-lisa-3.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Out Case",
+                    "Sticker (Pre-Order only)",
+                    "OST QR Card",
+                    "Selfie with Game Coupon",
+                    "Photo Card Set (8 of 12)",
+                    "Bookmark (Random 1 of 2)"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "you",
+        "title": "You & Me",
+        "date": "October 6, 2023",
+        "type": "Single",
+        "image": "../images/albums/you-and-me.jpg",
+        "description": "Jennie's single.",
+        "tracks": [
+            "You & Me",
+            "You & Me (Coachella ver.)"
+        ]
+    },
+    {
+        "id": "rockstar",
+        "title": "Rockstar",
+        "date": "June 27, 2024",
+        "type": "Single",
+        "image": "../images/albums/rockstar.jpg",
+        "description": "Lisa's single.",
+        "tracks": [
+            "Rockstar"
+        ]
+    },
+    {
+        "id": "moon",
+        "title": "Moonlit Floor",
+        "date": "October 4, 2024",
+        "type": "Single",
+        "image": "../images/albums/moonlit.jpg",
+        "description": "Lisa's single.",
+        "tracks": [
+            "Moonlit Floor"
+        ]
+    },
+    {
+        "id": "mantra",
+        "title": "Mantra",
+        "date": "October 11, 2024",
+        "type": "Single",
+        "image": "../images/albums/mantra.jpg",
+        "description": "Jennie's single.",
+        "tracks": [
+            "Mantra"
+        ]
+    },
+    {
+        "id": "numberone",
+        "title": "number one girl",
+        "date": "November 22, 2024",
+        "type": "Single",
+        "image": "../images/albums/number-one-girl.jpg",
+        "description": "Rosé's single.",
+        "tracks": [
+            "number one girl"
+        ]
+    },
+    {
+        "id": "rosie",
+        "title": "rosie",
+        "date": "December 6, 2024",
+        "type": "1st Solo Studio Album",
+        "image": "../images/albums/rosie.jpg",
+        "description": "Rosé's debut solo studio album.",
+        "tracks": [
+            "number one girl"
+        ]
+    },
+    {
+        "id": "amortage",
+        "title": "Amortage",
+        "date": "February 14, 2025",
+        "type": "Solo Album",
+        "image": "../images/albums/amortage.jpg",
+        "description": "Jisoo's debut solo album.",
+        "tracks": [
+            "earthquake",
+            "Your Love",
+            "TEARS",
+            "Hugs & Kisses"
+        ]
+    },
+    {
+        "id": "alter-ego",
+        "title": "Amortage",
+        "date": "February 14, 2025",
+        "type": "1st Solo Studio Album",
+        "image": "../images/albums/alter-ego.jpg",
+        "description": "Lisa's debut solo studio album.",
+        "tracks": [
+            "Born Again (feat. Doja Cat & RAYE)",
+            "Rockstar",
+            "Elastigirl",
+            "Thunder",
+            "New Woman (feat. Rosalia)",
+            "FXCK UP THE WORLD (feat. Future)",
+            "Rapunzel (feat. Megan Thee Stallion)",
+            "Moonlit Floor (Kiss Me)",
+            "When I'm With You (feat. Tyla)",
+            "BADGRRRL",
+            "Lifestyle",
+            "Chill",
+            "Dream",
+            "FXCK UP THE WORLD (Vixi Solo Version)",
+            "Rapunzel (Kiki Solo Version)"
+        ]
+    },
+    {
+        "id": "ruby",
+        "title": "RUBY",
+        "date": "March 7, 2025",
+        "type": "1st Solo Studio Album",
+        "image": "../images/albums/ruby.jpg",
+        "description": "Jennie's debut solo studio album.",
+        "tracks": [
+            "Intro: JANE with FKJ",
+            "like JENNIE",
+            "start a war",
+            "Handlebars",
+            "with the IE (way up)",
+            "ExtraL (feat. Doechii)",
+            "Mantra",
+            "Love Hangover (feat. Dominic Fike)",
+            "ZEN",
+            "Damn Right (feat. Childish Gambino & Kali Uchis)",
+            "F.T.S",
+            "Filter",
+            "Seoul City",
+            "Starlight",
+            "twin"
+        ]
+    },
+    {
+        "id": "messy",
+        "title": "Messy",
+        "date": "May 8, 2025",
+        "type": "Single",
+        "image": "../images/albums/messy.jpg",
+        "description": "Rosé's single.",
+        "tracks": [
+            "Messy"
+        ]
+    },
+    {
+        "id": "jump",
+        "title": "JUMP",
+        "date": "July 11, 2025",
+        "type": "Digital Single",
+        "image": "../images/albums/jump.jpg",
+        "description": "BLACKPINK's digital single.",
+        "tracks": [
+            "JUMP"
+        ]
+    },
+    {
+        "id": "deadline",
+        "title": "Deadline",
+        "date": "February 27, 2026",
+        "type": "3rd Mini Album",
+        "image": "../images/albums/deadline.jpg",
+        "description": "BLACKPINK's third mini album.",
+        "tracks": [
+            "JUMP",
+            "GO",
+            "Me and my",
+            "Champiom",
+            "Fxxxboy"
+        ]
+    },
+    {
+        "id": "less",
+        "title": "Less Than A Lover",
+        "date": "July 24, 2026",
+        "type": "Single",
+        "image": "../images/albums/less-than-a-lover.jpg",
+        "description": "Jennie's single.",
+        "tracks": [
+            "Less Than A Lover"
+        ]
+    },
+    {
+        "id": "sawadika",
+        "title": "SaWaDiKa",
+        "date": "September 4, 2026",
+        "type": "Single",
+        "image": "../images/albums/sawadika.jpg",
+        "description": "Lisa's single.",
+        "tracks": [
+            "SaWaDiKa"
+        ]
+    },
+    {
+        "id": "click",
+        "title": "CLICK",
+        "date": "September 4, 2026",
+        "type": "Single",
+        "image": "../images/albums/click.jpg",
+        "description": "Jisoo's single.",
+        "tracks": [
+            "CLICK"
+        ]
+    },
+    {
+        "id": "press-pay",
+        "title": "PRESS PLAY",
+        "date": "October 23, 2026",
+        "type": "EP",
+        "image": "../images/albums/press-play.jpg",
+        "description": "Lisa's first EP.",
+        "tracks": [
+            "SaWaDiKa",
+            "V12",
+            "Cobra",
+            "Tarantino",
+            "Cut You Off",
+            "Sweat"
+        ]
+    },
+    {
+        "id": "addicted",
+        "title": "ADDICTED",
+        "date": "October 29, 2026",
+        "type": "Single",
+        "image": "../images/albums/addicted.jpg",
+        "description": "Jisoo's single.",
+        "tracks": [
+            "ADDICTED"
+        ]
+    }
+]
