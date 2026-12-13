@@ -1726,7 +1726,7 @@
         "versions": [
             {
                 "id": "album-kr",
-                "name": "Rosie KR & Retail Exclusive",
+                "name": "KR & Retail Exclusive",
                 "image": "../images/albums/album-ver/rosie-kr-retail.jpg",
                 "photocards":[
                     {
@@ -1789,23 +1789,38 @@
             },
             {
                 "id": "album-jewel",
-                "name": "Rosie Jewelcase",
+                "name": "Jewelcase",
                 "image": "../images/albums/album-ver/rosie-jewelcase.png"
             },
             {
                 "id": "album-jewel-band",
-                "name": "Rosie Jewelcase Band Cover",
+                "name": "Jewelcase Band Cover",
                 "image": "../images/albums/album-ver/rosie-jewel-band-cover.jpg"
             },
             {
                 "id": "album-japan",
-                "name": "Rosie Japan ver.",
+                "name": "Japan ver.",
                 "image": "../images/albums/album-ver/rosie-japan.jpg"
             },
             {
+                "id": "album-spotify-lp",
+                "name": "Spotify Vinyl",
+                "image": "../images/albums/album-ver/rosie-spotify-lp.jpg"
+            },
+            {
                 "id": "album-red-lp",
-                "name": "Rosie Red vinyl & Red Apple Vinyl",
+                "name": "Red vinyl & Red Apple Vinyl",
                 "image": "../images/albums/album-ver/rosie-red-lp.jpg"
+            },
+            {
+                "id": "album-4-lp",
+                "name": "4 vampirehollie excl. Vinyls",
+                "image": "../images/albums/album-ver/rosie-lp-4.jpg"
+            },
+            {
+                "id": "album-urban-lp",
+                "name": "Urban Outfitters excl. 7-inch Vinyl",
+                "image": "../images/albums/album-ver/rosie-urban.jpg"
             }
         ]
     },
@@ -1821,6 +1836,82 @@
             "Your Love",
             "TEARS",
             "Hugs & Kisses"
+        ],
+        "versions": [
+            {
+                "id": "album-excl",
+                "name": "Exclusive Purple & Black Version",
+                "image": "../images/albums/album-ver/amortage-excl.jpg",
+                "inclusions": [
+                    "Outbox",
+                    "Screenplay Book",
+                    "CD",
+                    "Flipbook",
+                    "Postcards 2ea",
+                    "Photocard Random 1 of 4",
+                    "Polaroid Random 1 of 4",
+                    "Key Tag  Random 1 OF 4 (Early Bird Special)"
+                ]
+            },
+            {
+                "id": "album-deluxe",
+                "name": "Deluxe Edition Purple & Black Version",
+                "image": "../images/albums/album-ver/amortage-excl.jpg",
+                "inclusions": [
+                    "Outbox",
+                    "Screenplay Book",
+                    "CD",
+                    "Flipbook",
+                    "Postcards 2ea",
+                    "Photocard Random 1 of 4",
+                    "Polaroid Random 1 of 4"
+                ]
+            },
+            {
+                "id": "album-reels",
+                "name": "Reel Version",
+                "image": "../images/albums/album-ver/amortage-reels.jpg",
+                "inclusions": [
+                    "Outbox",
+                    "Viewfinder",
+                    "NFC Reel",
+                    "Flipbook"
+                ]
+            },
+            {
+                "id": "album-app",
+                "name": "App Version",
+                "image": "../images/albums/album-ver/amortage-app.jpg",
+                "inclusions": [
+                    "Outbox",
+                    "KiT Album",
+                    "Postcards 5ea",
+                    "Photocard Random 1 of 2"
+                ]
+            },
+            {
+                "id": "album-app-black",
+                "name": "App Black Version (Malaysia Excl.)",
+                "image": "../images/albums/album-ver/amortage-app-black.jpg"
+            },
+            {
+                "id": "album-pink-lp",
+                "name": "Pink Vinyl Version",
+                "image": "../images/albums/album-ver/amortage-pink-lp.jpg"
+            },
+            {
+                "id": "album-heart-lp",
+                "name": "Heart Vinyl Version",
+                "image": "../images/albums/album-ver/amortage-heart-lp.jpg",
+                "inclusions":[
+                    "- CLEAR SLEEVE 316 x 316 (mm)
+                    - COVER INSERT 300 x 300 (mm)
+                    - HEART VINYL  271 x 274 (mm)
+                    - PHOTOBOOK  300 x 300 (mm)
+                    - STICKER   204 x 184 (mm) 
+                    - POSTER   900 x 600 (mm)"
+                ]
+            }
         ]
     },
     {
