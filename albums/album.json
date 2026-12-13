@@ -1634,6 +1634,39 @@
         "description": "Lisa's single.",
         "tracks": [
             "Rockstar"
+        ],
+        "versions": [
+            {
+                "id": "rockstar",
+                "name": "Rockstar Jewelcase",
+                "image": "../images/albums/album-ver/rockstar.jpg",
+                "photocards": [
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/rockstar/rock-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/rockstar/rock-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/rockstar/rock-3.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/rockstar/rock-4.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/rockstar/rock-5.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/rockstar/rock-6.jpg"
+                    }
+                ]
+            }
         ]
     },
     {
@@ -1677,7 +1710,103 @@
         "image": "../images/albums/rosie.jpg",
         "description": "Rosé's debut solo studio album.",
         "tracks": [
-            "number one girl"
+            "number one girl",
+            "3am",
+            "two years",
+            "toxic till the end",
+            "drinks or coffee",
+            "APT.",
+            "gameboy",
+            "stay a little longer",
+            "not the same",
+            "call it the end",
+            "to bad for us",
+            "dance all night"
+        ],
+        "versions": [
+            {
+                "id": "album-kr",
+                "name": "Rosie KR & Retail Exclusive",
+                "image": "../images/albums/album-ver/rosie-kr-retail.jpg",
+                "photocards":[
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-3.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-5.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-9.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-4.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-1.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-2.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-7.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-6.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-8.jpg"
+                    },
+                    {
+                        "member": "Album PC",
+                        "image": "../images/albums/album-ver/rosie/rosie-10.jpg"
+                    },
+                    {
+                        "member": "KR Excl",
+                        "image": "../images/albums/album-ver/rosie/rosie-kr-1.jpg"
+                    },
+                    {
+                        "member": "KR Excl",
+                        "image": "../images/albums/album-ver/rosie/rosie-kr-2.jpg"
+                    },
+                    {
+                        "member": "KR Excl",
+                        "image": "../images/albums/album-ver/rosie/rosie-kr-3.jpg"
+                    },
+                    {
+                        "member": "KR Excl",
+                        "image": "../images/albums/album-ver/rosie/rosie-kr-4.jpg"
+                    }
+                ]
+            },
+            {
+                "id": "album-jewel",
+                "name": "Rosie Jewelcase",
+                "image": "../images/albums/album-ver/rosie-jewelcase.png"
+            },
+            {
+                "id": "album-jewel-band",
+                "name": "Rosie Jewelcase Band Cover",
+                "image": "../images/albums/album-ver/rosie-jewel-band-cover.jpg"
+            },
+            {
+                "id": "album-japan",
+                "name": "Rosie Japan ver.",
+                "image": "../images/albums/album-ver/rosie-japan.jpg"
+            },
+            {
+                "id": "album-red-lp",
+                "name": "Rosie Red vinyl & Red Apple Vinyl",
+                "image": "../images/albums/album-ver/rosie-red-lp.jpg"
+            }
         ]
     },
     {
