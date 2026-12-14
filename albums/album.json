@@ -1842,6 +1842,40 @@
                 "id": "album-excl",
                 "name": "Exclusive Purple & Black Version",
                 "image": "../images/albums/album-ver/amortage-excl.jpg",
+                "photocards": [
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-1.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-2.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-3.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-4.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-1.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-2.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-3.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-4.jpg"
+                    }
+                ],
                 "inclusions": [
                     "Outbox",
                     "Screenplay Book",
@@ -1857,6 +1891,40 @@
                 "id": "album-deluxe",
                 "name": "Deluxe Edition Purple & Black Version",
                 "image": "../images/albums/album-ver/amortage-excl.jpg",
+                "photocards": [
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-1.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-2.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-3.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/purple-4.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-1.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-2.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-3.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/black-4.jpg"
+                    }
+                ],
                 "inclusions": [
                     "Outbox",
                     "Screenplay Book",
@@ -1882,6 +1950,16 @@
                 "id": "album-app",
                 "name": "App Version",
                 "image": "../images/albums/album-ver/amortage-app.jpg",
+                "photocards": [
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/app-1.jpg"
+                    },
+                    {
+                        "member": "Purple",
+                        "image": "../images/albums/album-ver/amortage/app-2.jpg"
+                    }
+                ],
                 "inclusions": [
                     "Outbox",
                     "KiT Album",
@@ -1892,24 +1970,68 @@
             {
                 "id": "album-app-black",
                 "name": "App Black Version (Malaysia Excl.)",
-                "image": "../images/albums/album-ver/amortage-app-black.jpg"
+                "image": "../images/albums/album-ver/amortage-app-black.jpg",
+                "photocards": [
+                    {
+                        "member": "Black",
+                        "image": "../images/albums/album-ver/amortage/app-black-1.jpg"
+                    },
+                    {
+                        "member": "Black",
+                        "image": "../images/albums/album-ver/amortage/app-black-2.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Outbox",
+                    "KiT Album",
+                    "Postcards 5ea",
+                    "Photocard Random 1 of 2"
+                ]
             },
             {
                 "id": "album-pink-lp",
                 "name": "Pink Vinyl Version",
-                "image": "../images/albums/album-ver/amortage-pink-lp.jpg"
+                "image": "../images/albums/album-ver/amortage-pink-lp.jpg",
+                "inclusions": [
+                    "Gatefold",
+                    "VINYL",
+                    "Photobook",
+                    "Sticker",
+                    "Poster"
+                ]
             },
             {
                 "id": "album-heart-lp",
                 "name": "Heart Vinyl Version",
                 "image": "../images/albums/album-ver/amortage-heart-lp.jpg",
                 "inclusions":[
-                    "- CLEAR SLEEVE 316 x 316 (mm)
-                    - COVER INSERT 300 x 300 (mm)
-                    - HEART VINYL  271 x 274 (mm)
-                    - PHOTOBOOK  300 x 300 (mm)
-                    - STICKER   204 x 184 (mm) 
-                    - POSTER   900 x 600 (mm)"
+                    "Clear Sleeve",
+                    "Cover Insert",
+                    "Heart Vinyl",
+                    "Photobook",
+                    "Sticker",
+                    "Poster"
+                ]
+            },
+            {
+                "id": "photobook",
+                "name": "Jisoo: The Edit Photobook",
+                "image": "../images/albums/album-ver/amortage-photobook.jpg",
+                "photocards": [
+                    {
+                        "member": "Polaroid",
+                        "image": "../images/albums/album-ver/amortage/pb-pola.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Out Box",
+                    "Photobook",
+                    "Paper Holder Set",
+                    "Holder",
+                    "Mini Poster",
+                    "Letter Paper",
+                    "Polaroid Photocard",
+                    "Sticker"
                 ]
             }
         ]
