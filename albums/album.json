@@ -1090,7 +1090,7 @@
             },
             {
                 "id": "kit-album",
-                "name": "Kit Version",
+                "name": "KiT Version",
                 "image": "../images/albums/album-ver/lalisa-kit.jpg",
                 "photocards": [
                     {
@@ -1201,32 +1201,110 @@
         ],
         "versions": [
             {
+                "id": "black-ver",
                 "name": "Black Version",
-                "image": "../images/albums/album-ver/born-pink-black.jpg"
+                "image": "../images/albums/album-ver/born-pink-black.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "CD",
+                    "Photobook",
+                    "Envelope",
+                    "Accordion Lyrics Paper",
+                    "Random Large Postcard (1 of 4)",
+                    "Random Postcard (1 of 4)",
+                    "Random Instant Polaroid (2 of 8)",
+                    "Random Selfie (1 of 8)",
+                    "Sticker (First press only)",
+                    "Poster (First press only)"
+                ]
             },
             {
+                "id": "pink-ver",
                 "name": "Pink Version",
-                "image": "../images/albums/album-ver/born-pink-pink.jpg"
+                "image": "../images/albums/album-ver/born-pink-pink.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "CD",
+                    "Photobook",
+                    "Envelope",
+                    "Accordion Lyrics Paper",
+                    "Random Large Postcard (1 of 4)",
+                    "Random Postcard (1 of 4)",
+                    "Random Instant Polaroid (2 of 8)",
+                    "Random Selfie (1 of 8)",
+                    "Sticker (First press only)",
+                    "Poster (First press only)"
+                ]
             },
             {
+                "id": "grey-ver",
                 "name": "Grey Version",
-                "image": "../images/albums/album-ver/born-pink-grey.jpg"
+                "image": "../images/albums/album-ver/born-pink-grey.jpg",
+                "inclusions": [
+                    "Package Box",
+                    "CD",
+                    "Photobook",
+                    "Envelope",
+                    "Accordion Lyrics Paper",
+                    "Random Large Postcard (1 of 4)",
+                    "Random Postcard (1 of 4)",
+                    "Random Instant Polaroid (2 of 8)",
+                    "Random Selfie (1 of 8)",
+                    "Sticker (First press only)",
+                    "Poster (First press only)"
+                ]
             },
             {
-                "name": "Jewelcase Jisoo Version",
-                "image": "../images/albums/album-ver/born-pink-jisoo-jewelcase.jpg"
+                "id": "digipack",
+                "name": "Digipack Member Version",
+                "image": "../images/albums/album-ver/born-pink-digipack.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jennie Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Rosé Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-rose-2.jpg"
+                    },
+                    {
+                        "member": "Lisa Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa Digipack",
+                        "image": "../images/albums/album-ver/born-pink/digi-lisa-2.jpg"
+                    }
+                ],
+                "inclusions": [
+                    "Digipack",
+                    "CD",
+                    "Booklet",
+                    "Envelope",
+                    "Random Photocard (1 of 2)",
+                    "Accordion Lyrics Paper",
+                    "Folded Poster (First press only)"
+                ]
             },
             {
-                "name": "Jewelcase Jennie Version",
-                "image": "../images/albums/album-ver/born-pink-jennie-jewelcase.jpg"
-            },
-            {
-                "name": "Jewelcase Rosé Version",
-                "image": "../images/albums/album-ver/born-pink-rose-jewelcase.jpg"
-            },
-            {
-                "name": "Jewelcase Lisa Version",
-                "image": "../images/albums/album-ver/born-pink-lisa-jewelcase.jpg"
+                "name": "Jewelcase Member Version",
+                "image": "../images/albums/album-ver/born-pink-jewelcases.jpg"
             },
             {
                 "name": "Vinyl Clear Version",
@@ -1241,20 +1319,8 @@
                 "image": "../images/albums/album-ver/born-pink-vinyl-pink.png"
             },
             {
-                "name": "Cassette Jisoo Version",
-                "image": "../images/albums/album-ver/born-pink-jisoo-cassette.png"
-            },
-            {
-                "name": "Cassette Jennie Version",
-                "image": "../images/albums/album-ver/born-pink-jennie-cassette.png"
-            },
-            {
-                "name": "Cassette Rosé Version",
-                "image": "../images/albums/album-ver/born-pink-rose-cassette.png"
-            },
-            {
-                "name": "Cassette Lisa Version",
-                "image": "../images/albums/album-ver/born-pink-lisa-cassette.png"
+                "name": "Cassette Member Version",
+                "image": "../images/albums/album-ver/born-pink-cassettes.jpg"
             },
             {
                 "name": "CD Version",

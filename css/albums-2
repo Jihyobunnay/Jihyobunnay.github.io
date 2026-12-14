@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+header {
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.logo h2 {
+    color: hotpink;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    padding-right: 50px;
+}
+
+nav ul li a {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: hotpink;
+}
+
+.albums-section {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: rgb(40, 40, 40);
+}
+
+.albums-section h1,
+.tracklists h1 {
+    font-size: 35px;
+    color: hotpink;
+    margin-bottom: 15px;
+}
+
+.albums-intro {
+    margin-bottom: 40px;
+    color: white;
+}
+
+.albums-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.album-card {
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.album-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+}
+
+.album-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.album-content {
+    padding: 20px;
+}
+
+.album-content h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.album-date {
+    color: hotpink;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.album-content a {
+    display: inline-block;
+    color: hotpink;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.album-content a:hover {
+    text-decoration: underline;
+}
+
+.tracklists {
+    padding: 40px;
+    text-align: center;
+}
+
+.tracklist-card {
+    background-color: black;
+    color: white;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    scroll-margin-top: 20px;
+}
+
+.tracklist-card h2 {
+    color: hotpink;
+    margin-bottom: 20px;
+}
+
+.tracklist-card ol {
+    text-align: left;
+    padding-left: 30px;
+    line-height: 2;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}

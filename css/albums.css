@@ -155,3 +155,104 @@ footer {
     padding-top: 20px;
     padding-bottom: 20px;
 }
+
+
+/* ALBUM GRID */
+.albums-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* ALBUM CARDS */
+.albums-container .album-card {
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.albums-container .album-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+}
+
+/* ALBUM IMAGES */
+.albums-container .album-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* ALBUM TEXT */
+.albums-container .album-content {
+    padding: 20px;
+}
+
+.albums-container .album-content h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.album-card.hidden {
+    display: none;
+}
+
+
+/* FILTER SECTION */
+.filter-section {
+    margin: 40px auto;
+    text-align: center;
+}
+
+.filter-section h2 {
+    color: hotpink;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* FILTER BUTTONS */
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* INDIVIDUAL BUTTONS */
+.filter-btn {
+    background-color: black;
+    color: white;
+    border: 2px solid hotpink;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.filter-btn:hover {
+    background-color: hotpink;
+    color: black;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+}
+
+/* ACTIVE BUTTON */
+.filter-btn.active {
+    background-color: hotpink;
+    color: black;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+}
+
+/* HIDDEN ALBUMS */
+.album-card.hidden {
+    display: none;
+}
