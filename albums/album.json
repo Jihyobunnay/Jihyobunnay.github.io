@@ -1204,6 +1204,72 @@
                 "id": "black-ver",
                 "name": "Black Version",
                 "image": "../images/albums/album-ver/born-pink-black.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/black-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/black-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/black-jisoo-pola-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/black-jisoo-pola-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/black-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/black-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/black-jennie-pola-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/black-jennie-pola-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/black-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/black-rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/black-rose-pola-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/black-rose-pola-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/black-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/black-lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/black-lisa-pola-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/black-lisa-pola-2.jpg"
+                    }
+                ],
                 "inclusions": [
                     "Package Box",
                     "CD",
@@ -1222,6 +1288,72 @@
                 "id": "pink-ver",
                 "name": "Pink Version",
                 "image": "../images/albums/album-ver/born-pink-pink.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/pink-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/pink-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/pink-jisoo-pola-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/pink-jisoo-pola-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/pink-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/pink-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/pink-jennie-pola-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/pink-jennie-pola-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/pink-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/pink-rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/pink-rose-pola-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/pink-rose-pola-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/pink-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/pink-lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/pink-lisa-pola-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/pink-lisa-pola-2.jpg"
+                    }
+                ],
                 "inclusions": [
                     "Package Box",
                     "CD",
@@ -1240,6 +1372,72 @@
                 "id": "grey-ver",
                 "name": "Grey Version",
                 "image": "../images/albums/album-ver/born-pink-grey.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/gray-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/gray-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/gray-jisoo-pola-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/gray-jisoo-pola-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/gray-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/gray-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/gray-jennie-pola-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/gray-jennie-pola-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/gray-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/gray-rose-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/gray-rose-pola-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/gray-rose-pola-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/gray-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/gray-lisa-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/gray-lisa-pola-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/gray-lisa-pola-2.jpg"
+                    }
+                ],
                 "inclusions": [
                     "Package Box",
                     "CD",
@@ -1303,8 +1501,68 @@
                 ]
             },
             {
+                "name": "KiT Version",
+                "image": "../images/albums/album-ver/born-pink-kit.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/kit-jisoo.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/kit-jennie.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/kit-rose.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/kit-lisa.jpg"
+                    }
+                ]
+            },
+            {
                 "name": "Jewelcase Member Version",
                 "image": "../images/albums/album-ver/born-pink-jewelcases.jpg"
+            },
+            {
+                "name": "2nd Vinyl Limited Edition",
+                "image": "../images/albums/album-ver/born-pink-limited-lp.jpg",
+                "photocards": [
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-jisoo-1.jpg"
+                    },
+                    {
+                        "member": "Jisoo",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-jisoo-2.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-jennie-1.jpg"
+                    },
+                    {
+                        "member": "Jennie",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-jennie-2.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-rose-1.jpg"
+                    },
+                    {
+                        "member": "Rosé",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-rose-2.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-lisa-1.jpg"
+                    },
+                    {
+                        "member": "Lisa",
+                        "image": "../images/albums/album-ver/born-pink/vinyl-lisa-2.jpg"
+                    }
+                ]
             },
             {
                 "name": "Vinyl Clear Version",
@@ -2104,7 +2362,7 @@
     },
     {
         "id": "alter-ego",
-        "title": "Amortage",
+        "title": "Alter Ego",
         "date": "February 14, 2025",
         "type": "1st Solo Studio Album",
         "image": "../images/albums/alter-ego.jpg",
@@ -2125,6 +2383,46 @@
             "Dream",
             "FXCK UP THE WORLD (Vixi Solo Version)",
             "Rapunzel (Kiki Solo Version)"
+        ],
+        "versions": [
+            { 
+                "id": "album-kiki",
+                "name": "Kiki version",
+                "image": "../images/albums/album-ver/alter-ego-kiki.jpg",
+                "photocards": [
+                    {
+                        "member": "Kiki",
+                        "image": "../images/albums/album-ver/alter-ego/kiki-1.jpg"
+                    },
+                    {
+                        "member": "Kiki",
+                        "image": "../images/albums/album-ver/alter-ego/kiki-2.jpg"
+                    },
+                    {
+                        "member": "Kiki",
+                        "image": "../images/albums/album-ver/alter-ego/kiki-3.jpg"
+                    }
+                ]
+            },
+            { 
+                "id": "album-roxi",
+                "name": "Roxi version",
+                "image": "../images/albums/album-ver/alter-ego-roxi.jpg",
+                "photocards": [
+                    {
+                        "member": "Kiki",
+                        "image": "../images/albums/album-ver/alter-ego/roxi-1.jpg"
+                    },
+                    {
+                        "member": "Kiki",
+                        "image": "../images/albums/album-ver/alter-ego/roxi-2.jpg"
+                    },
+                    {
+                        "member": "Kiki",
+                        "image": "../images/albums/album-ver/alter-ego/roxi-3.jpg"
+                    }
+                ]
+            }
         ]
     },
     {
