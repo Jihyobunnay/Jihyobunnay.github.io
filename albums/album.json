@@ -2386,9 +2386,9 @@
         ],
         "versions": [
             { 
-                "id": "album-kiki",
-                "name": "Kiki version",
-                "image": "../images/albums/album-ver/alter-ego-kiki.jpg",
+                "id": "album-all-ego",
+                "name": "All Photobook Versions",
+                "image": "../images/albums/album-ver/alter-ego-all.jpg",
                 "photocards": [
                     {
                         "member": "Kiki",
@@ -2401,26 +2401,84 @@
                     {
                         "member": "Kiki",
                         "image": "../images/albums/album-ver/alter-ego/kiki-3.jpg"
-                    }
-                ]
-            },
-            { 
-                "id": "album-roxi",
-                "name": "Roxi version",
-                "image": "../images/albums/album-ver/alter-ego-roxi.jpg",
-                "photocards": [
+                    },
                     {
-                        "member": "Kiki",
+                        "member": "Roxi",
                         "image": "../images/albums/album-ver/alter-ego/roxi-1.jpg"
                     },
                     {
-                        "member": "Kiki",
+                        "member": "Roxi",
                         "image": "../images/albums/album-ver/alter-ego/roxi-2.jpg"
                     },
                     {
-                        "member": "Kiki",
+                        "member": "Roxi",
                         "image": "../images/albums/album-ver/alter-ego/roxi-3.jpg"
+                    },
+                    {
+                        "member": "Speedi",
+                        "image": "../images/albums/album-ver/alter-ego/speedi-1.jpg"
+                    },
+                    {
+                        "member": "Speedi",
+                        "image": "../images/albums/album-ver/alter-ego/speedi-2.jpg"
+                    },
+                    {
+                        "member": "Speedi",
+                        "image": "../images/albums/album-ver/alter-ego/speedi-3.jpg"
+                    },
+                    {
+                        "member": "Sunni",
+                        "image": "../images/albums/album-ver/alter-ego/sunni-1.jpg"
+                    },
+                    {
+                        "member": "Sunni",
+                        "image": "../images/albums/album-ver/alter-ego/sunni-2.jpg"
+                    },
+                    {
+                        "member": "Sunni",
+                        "image": "../images/albums/album-ver/alter-ego/sunni-3.jpg"
+                    },
+                    {
+                        "member": "Vixi",
+                        "image": "../images/albums/album-ver/alter-ego/vixi-1.jpg"
+                    },
+                    {
+                        "member": "Vixi",
+                        "image": "../images/albums/album-ver/alter-ego/vixi-2.jpg"
+                    },
+                    {
+                        "member": "Vixi",
+                        "image": "../images/albums/album-ver/alter-ego/vixi-3.jpg"
                     }
+                ],
+                "inclusions": [
+                    "CD-r",
+                    "Photobook",
+                    "O-Card Slip Cover",
+                    "Holographic Star Sticker",
+                    "Alter Ego Sticker Sheet",
+                    "Ego Specific Sticker Sheet",
+                    "Photocard Holder",
+                    "Photocards Random 2ea of 15"
+                ]
+            },
+            { 
+                "id": "album-jc",
+                "name": "Jewelcase version",
+                "image": "../images/albums/album-ver/alter-ego-jc.png",
+                "inclusions": [
+                    "CD-r",
+                    "Photobook",
+                    "Holographic Star Sticker",
+                    "Photocards Random 1 of 15"
+                ]
+            },
+            { 
+                "id": "album-lp",
+                "name": "Vinyl version",
+                "image": "../images/albums/album-ver/alter-ego-lp.jpg",
+                "inclusions": [
+                    ""
                 ]
             }
         ]
@@ -2448,6 +2506,22 @@
             "Seoul City",
             "Starlight",
             "twin"
+        ],
+        "versions": [
+            {
+                "id": "ruby-pb",
+                "name": "Photobook Versions",
+                "image": "../images/albums/album-ver/ruby-pb.jpg",
+                "photocards": [
+                    {
+                        "member": "",
+                        "image": ""
+                    }
+                ],
+                "inclusions": [
+                    ""
+                ]
+            }
         ]
     },
     {
